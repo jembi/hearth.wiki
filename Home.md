@@ -6,8 +6,7 @@ Hearth is an implementation of a [FHIR](http://hl7.org/fhir/) server. Its curren
 
 
 * It supports both **JSON** and **XML**, and conversion between the two using the [FHIR.js module](https://www.npmjs.com/package/fhir). Supports using both the `Accepts:` header and the `_format` parameter for defining the response format.
-* It supports the read, vread, search, create, update, delete, _history (on either resource types or specific resources, global history is not supported) and batch/transaction FHIR [interactions](https://www.hl7.org/fhir/http.html) for ALL resources
-* It supports creation of a resource through the update method for ALL resources. An update where the resource does not exist will create a new resource. For more on this click [updateCreate](https://www.hl7.org/fhir/capabilitystatement-definitions.html#CapabilityStatement.rest.resource.updateCreate)
+* It supports the read, vread, search, create, update ([creates if resource does not exist](https://www.hl7.org/fhir/capabilitystatement-definitions.html#CapabilityStatement.rest.resource.updateCreate)), delete, _history (on either resource types or specific resources, global history is not supported) and batch/transaction FHIR [interactions](https://www.hl7.org/fhir/http.html) for ALL resources
 * It supports ALL query parameters defined for ALL resources with the exception of parameters of type number or quantity - this is done by reading and processing the downloadable FHIR definitions files (only support the _since param for _history)
 * It supports chained parameter queries to the nth degree
 * It supports query parameter modifiers for string types, including `exact` and `contains`
