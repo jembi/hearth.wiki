@@ -1,5 +1,6 @@
-* [Installation](https://github.com/jembi/hearth/wiki/Installation)
 * [Supported Versions](https://github.com/jembi/hearth/wiki/Supported-Versions)
+* [Installation](https://github.com/jembi/hearth/wiki/Installation)
+* [Configuration](https://github.com/jembi/hearth/wiki/Configuration)
 * Resource Features
   * [CRUD Interactions](https://github.com/jembi/hearth/wiki/Resource-CRUD-Interactions)
   * [Resource Validation](https://github.com/jembi/hearth/wiki/Resource-Validation)
