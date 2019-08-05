@@ -1,7 +1,7 @@
-* [Resource Features](https://github.com/jembi/hearth/wiki)
-  * CRUD Interactions
-  * Validation
-  * Query parameters
-  * Content Negotiation
-  * Matching
+* Resource Features
+  * [CRUD Interactions](https://github.com/jembi/hearth/wiki/Resource-CRUD-Interactions)
+  * [Resource Validation](https://github.com/jembi/hearth/wiki/Resource-Validation)
+  * [Query Parameters](https://github.com/jembi/hearth/wiki/Resource-Query-Parameters)
+  * [Content Negotiation](https://github.com/jembi/hearth/wiki/Resource-Content-Negotiation)
+  * [Matching](https://github.com/jembi/hearth/wiki/Resource-Matching)
 
