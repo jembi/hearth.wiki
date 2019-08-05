@@ -1,5 +1,9 @@
 ![Hearth](images/fhir-logo.png)
 
-Hearth is an implementation of a [FHIR](http://hl7.org/fhir/) server. Its currently supporting two versions of FHIR, namely [DSTU2](https://www.hl7.org/fhir/DSTU2/index.html) and [STU3](https://www.hl7.org/fhir/STU3/index.html). The version can be set in the config file, see [here](https://github.com/jembi/hearth/blob/master/config/default.json#L6)
+[Fast Healthcare Interoperability Resources](http://hl7.org/fhir/) (FHIR, pronounced "fire") is a draft standard describing data formats and elements (known as "resources") and an application programming interface (API) for exchanging electronic health records. The standard was created by the Health Level Seven International (HL7) health-care standards organisation.
+
+Hearth is an implementation of a FHIR server that has been written in NodeJS with a MongoDB database to store all the FHIR resources. 
+
+Hearth also supports some of the [FHIR-based IHE profiles](https://github.com/jembi/hearth/wiki/IHE-services) for enhanced functionality
 
 NB: WIP
