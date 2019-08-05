@@ -7,4 +7,5 @@
   * [Query Parameters](https://github.com/jembi/hearth/wiki/Resource-Query-Parameters)
   * [Content Negotiation](https://github.com/jembi/hearth/wiki/Resource-Content-Negotiation)
   * [Matching](https://github.com/jembi/hearth/wiki/Resource-Matching)
+* [IHE Services](https://github.com/jembi/hearth/wiki/IHE-services)
 
