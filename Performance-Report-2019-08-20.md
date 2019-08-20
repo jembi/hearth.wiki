@@ -2,6 +2,8 @@
 
 [View the full report here](https://docs.google.com/document/d/1nmD8I6exos8asv0IdR9cQyEIhNU8A_je9e7DfOuAjFY?usp=sharing)
 
+NB: This was an initial baseline report for Hearth to have some kind of an idea of how much Hearth is able to handle.
+
 ### Patient create stress test
 
 In this test, hearth is put under stress, with **100 virtual** users making as many create Patient resources as possible during a **two minute** interval
