@@ -10,4 +10,6 @@
   * [Matching](https://github.com/jembi/hearth/wiki/Resource-Matching)
   * [Terminology Service Lookup](https://github.com/jembi/hearth/wiki/Terminology-Service-Lookup)
 * [IHE Services](https://github.com/jembi/hearth/wiki/IHE-services)
+* Performance Reports
+  * [2019/08/20](https://github.com/jembi/hearth/wiki/Performance-Reports)
 
