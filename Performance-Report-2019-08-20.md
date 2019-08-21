@@ -16,7 +16,7 @@ In this test, hearth is put under stress, with **100 virtual** users making as m
 
 ### Patient-Encounter-Observations create test
 
-In this test we create a **Patient, an Encounter and 2 Observations ** for that patient. The observations created are retrieved and creation of the resources are verified. The resources are created sequentially, with the test making **5 HTTP requests in each iteration for two minutes**
+In this test we create a **Patient, an Encounter and 2 Observations** for that patient. The observations created are retrieved and creation of the resources are verified. The resources are created sequentially, with the test making **5 HTTP requests in each iteration for two minutes**
 
 |   | Cycle 1 | Cycle 2 | Average |
 | - |-------- | ------- | ------- |
