@@ -14,6 +14,23 @@ In this test, hearth is put under stress, with **100 virtual** users making as m
 | Request duration (Avg) (ms) | 189.75 | 204.55 | 199.46 | **197.92** |
 
 
+### Patient update-create stress test
+
+In this test, the patient resource is created through a **PUT** request. Hearth can be configured to create a new resource through the **PUT** method. Updating a resource that does not exist will then create a new resource. For this test, database indexing was done using the resource id. If there are no indexes the request will take longer.
+
+|   | Cycle 1 | Cycle 2 | Cycle 3 | Average |
+| - |-------- | ------- | ------- | ------- |
+| Number of iterations (requests) | 31425 | 32246 | 30749 | **31473** |
+| Request duration (Avg) (ms) | 376.69 | 365.46 | 385.99 | **376.05** |
+
+The test was also run five times (cycles) with no database index set. The patient resources in the database increases with each test cycle.
+
+|   | Cycle 1 | Cycle 2 | Cycle 3 | Cycle 4 | Cycle 5 |
+| - |-------- | ------- | ------- | ------- | ------- |
+| Number of iterations (requests) | 11805 | 6068 | 4461 | 4043 | 3799 |
+| Request duration (Avg) (ms) | 1 | 1.95 | 2.64 | 2.91 | 3.1 |
+
+
 ### Patient-Encounter-Observations create test
 
 In this test we create a **Patient, an Encounter and 2 Observations** for that patient. The observations created are retrieved and creation of the resources are verified. The resources are created sequentially, with the test making **5 HTTP requests in each iteration for two minutes**
